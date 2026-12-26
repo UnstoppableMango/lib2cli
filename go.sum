@@ -8,6 +8,8 @@ github.com/unstoppablemango/tdl v0.5.0 h1:C9eVr2E3EHaMypNg+B/yoQXmSdw/gL4/4xlXJC
 github.com/unstoppablemango/tdl v0.5.0/go.mod h1:tgtrjrrKvbYf8AHNrsThQbwYR9aE7PExDzhcNqaKQDs=
 github.com/unstoppablemango/tdl v0.5.4 h1:jf5yijWzBdNVURDoOjcXCykzLLH8EeYT9YTOAXOgL+o=
 github.com/unstoppablemango/tdl v0.5.4/go.mod h1:n4Gq+Msdoh1tVS8O61yprf7mBQgn1LKvwDziUyGU6IA=
+github.com/unstoppablemango/tdl v0.7.5 h1:u4BPojykZKGJCp8L+xkmRnPAk5JBO/7WGGQyX+EtPGk=
+github.com/unstoppablemango/tdl v0.7.5/go.mod h1:+Itx41y2OefWwskcHQyL1gkVfMLaYP1qxaTDZIEVIQ4=
 golang.org/x/mod v0.42.0 h1:ICeL3t2L30ljSPHHxDnR4fqVcBt/zR2zJAb9juavmQg=
 golang.org/x/mod v0.42.0/go.mod h1:u5fzIrRInkL8MaO1cbRkUHT64v303YIT5KEqpNr7jRs=
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
